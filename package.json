@@ -1,0 +1,54 @@
+{
+  "name": "ai-disclosure-check",
+  "version": "0.1.0",
+  "description": "Check that your store's chatbot and images tell people when AI is involved: asks your bot if it is human (including under role-play pressure), finds chat widgets and AI-generated image markers (C2PA, IPTC), and maps results to EU AI Act Article 50 and US state bot-disclosure laws.",
+  "type": "module",
+  "bin": {
+    "ai-disclosure-check": "bin/ai-disclosure-check.js"
+  },
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "dependencies": {
+    "store-bot-accuracy-test": "^0.1.0"
+  },
+  "keywords": [
+    "ai-act",
+    "eu-ai-act",
+    "article-50",
+    "ai-transparency",
+    "chatbot-disclosure",
+    "bot-disclosure",
+    "c2pa",
+    "content-credentials",
+    "ai-generated-images",
+    "ai-compliance",
+    "utah-ai-policy-act",
+    "ecommerce",
+    "chatbot-testing"
+  ],
+  "author": "Ahmad Zia (https://www.ahmadzia.com)",
+  "license": "MIT",
+  "homepage": "https://www.ahmadzia.com/tools/ai-disclosure-check",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MuhammadAhmadZia/ai-disclosure-check.git"
+  },
+  "bugs": {
+    "url": "https://github.com/MuhammadAhmadZia/ai-disclosure-check/issues"
+  }
+}
