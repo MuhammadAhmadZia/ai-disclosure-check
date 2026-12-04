@@ -41,7 +41,10 @@
     "ecommerce",
     "chatbot-testing"
   ],
-  "author": "Ahmad Zia (https://www.ahmadzia.com)",
+  "author": {
+    "name": "Ahmad Zia (Muhammad Ahmad Zia)",
+    "url": "https://www.ahmadzia.com"
+  },
   "license": "MIT",
   "homepage": "https://www.ahmadzia.com/tools/ai-disclosure-check",
   "repository": {

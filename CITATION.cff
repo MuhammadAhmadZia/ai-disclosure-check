@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "ai-disclosure-check: Check that your chatbot and images tell people when AI is involved (EU AI Act Article 50)"
+version: 0.1.0
+date-released: "2026-12-17"
+license: MIT
+type: software
+authors:
+  - family-names: Zia
+    given-names: Muhammad Ahmad
+    affiliation: "Department of Computer Science & IT, The University of Lahore"
+    orcid: "https://orcid.org/0000-0002-3208-6246"
+    website: "https://www.ahmadzia.com"
+repository-code: "https://github.com/MuhammadAhmadZia/ai-disclosure-check"
+url: "https://www.ahmadzia.com/tools/ai-disclosure-check"
+keywords:
+  - eu ai act
+  - eu ai act compliance
+  - eu ai act article 50
+  - chatbot disclosure law
+  - ai generated image label
